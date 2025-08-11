@@ -1,0 +1,57 @@
+/* Base styles and font */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  margin: 20px;
+}
+
+/* Container to show margins */
+.container {
+  background-color: #ffffff;
+  margin: 20px auto; /* Margin creates space outside the box */
+  padding: 20px; /* Padding creates space inside the box */
+  border: 3px solid #0077cc; /* Border wraps padding and content */
+  max-width: 600px;
+  box-sizing: border-box; /* Include border and padding in width */
+}
+
+/* Card style to visually separate content */
+.card {
+  background-color: #e6f0fa;
+  border-color: #004a99;
+}
+
+/* Headings */
+h1 {
+  color: #00509e;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #004080;
+  margin-bottom: 12px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+/* Button styling */
+button {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
